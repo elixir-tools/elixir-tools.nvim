@@ -1,5 +1,5 @@
 *elixir-tools.nvim.txt*
-                              For NVIM v0.8.0    Last change: 2026 December 17
+                              For NVIM v0.8.0    Last change: 2026 December 21
 
 ==============================================================================
 Table of Contents                        *elixir-tools.nvim-table-of-contents*
